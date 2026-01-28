@@ -1,0 +1,32 @@
+[
+  {
+    "credits": 100,
+    "currency": "huf",
+    "priceId": "price_1SlsEBEAcUmosVgk7FDZPejh"
+  },
+  {
+    "credits": 200,
+    "currency": "huf",
+    "priceId": "price_1SlsM4EAcUmosVgktdb14FOA"
+  },
+  {
+    "credits": 400,
+    "currency": "huf",
+    "priceId": "price_1SlsSjEAcUmosVgkUXLg6F2f"
+  },
+  {
+    "credits": 600,
+    "currency": "huf",
+    "priceId": "price_1SlsVOEAcUmosVgk9rYPohCW"
+  },
+  {
+    "credits": 1000,
+    "currency": "huf",
+    "priceId": "price_1SlsX6EAcUmosVgkZBVOsck7"
+  },
+  {
+    "credits": 1500,
+    "currency": "huf",
+    "priceId": "price_1SlsZ5EAcUmosVgkLsqfGPPc"
+  }
+]
